@@ -8,6 +8,6 @@ The maintenance procedure is as follows
 4. Check the [Makefile of Minimap2](https://github.com/lh3/minimap2/blob/master/Makefile) and if the Makefile has been changed, check if the [patch](https://github.com/kojix2/ruby-minimap2/blob/main/minimap2.patch) works correctly. If it does not work, create a new patch.
 5. Check [minimap.h](https://github.com/lh3/minimap2/blob/master/minimap.h). Any changes to the structure?
 6. (optional) Make fixes to accommodate changes in the Ruby language ecosystem.
-7. Update the version of ruby-minimap2.
-8. Release.
+7. Update the [version](https://github.com/kojix2/ruby-minimap2/blob/main/lib/minimap2/version.rb) of ruby-minimap2.
+8. Release. For now, I include the shared library for Ubuntu in the gem.
 9. Write a brief release note.
