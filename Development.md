@@ -5,8 +5,8 @@ The maintenance procedure is as follows
    * `git commit -m "Set minimap2 version to 2.XX"`
 3. Check the [python directory](https://github.com/lh3/minimap2/tree/master/python) of Minimap2 and see what files have been changed. Apply the changes to ruby-minimap2.
    * Members of MapOpt are often added.
-4. Check the Makefile of Minimap2 and if the Makefile has been changed, check if the patch works correctly. If it does not work, create a new patch.
-5. Check minimap2.h (optional)
+4. Check the [Makefile of Minimap2](https://github.com/lh3/minimap2/blob/master/Makefile) and if the Makefile has been changed, check if the [patch](https://github.com/kojix2/ruby-minimap2/blob/main/minimap2.patch) works correctly. If it does not work, create a new patch.
+5. Check [minimap.h](https://github.com/lh3/minimap2/blob/master/minimap.h). Any changes to the structure?
 6. Update the version of ruby-minimap2.
 7. Release.
 8. Write a brief release note.
