@@ -7,7 +7,7 @@ The maintenance procedure is as follows
    * Members of MapOpt are often added.
 4. Check the [Makefile of Minimap2](https://github.com/lh3/minimap2/blob/master/Makefile) and if the Makefile has been changed, check if the [patch](https://github.com/kojix2/ruby-minimap2/blob/main/minimap2.patch) works correctly. If it does not work, create a new patch.
 5. Check [minimap.h](https://github.com/lh3/minimap2/blob/master/minimap.h). Any changes to the structure?
-6. Make fixes to accommodate changes in the Ruby language ecosystem.
+6. (optional) Make fixes to accommodate changes in the Ruby language ecosystem.
 7. Update the version of ruby-minimap2.
 8. Release.
 9. Write a brief release note.
