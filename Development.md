@@ -1,6 +1,6 @@
 The maintenance procedure is as follows
 
-1. A new version of Minimap2 will be released.
+1. A new version of [Minimap2](https://github.com/lh3/minimap2) will be released.
 2. Update the version of Minimap2 in the Git submodule.
 3. Check the Python directory of Minimap2 and see what files have been changed. Apply the changes to ruby-minimap2.
 4. Check the Makefile of Minimap2 and if the Makefile has been changed, check if the patch works correctly. If it does not work, create a new patch.
