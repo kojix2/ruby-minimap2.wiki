@@ -9,5 +9,7 @@ The maintenance procedure is as follows
 5. Check [minimap.h](https://github.com/lh3/minimap2/blob/master/minimap.h). Any changes to the structure?
 6. (optional) Make fixes to accommodate changes in the Ruby language ecosystem.
 7. Update the [version](https://github.com/kojix2/ruby-minimap2/blob/main/lib/minimap2/version.rb) of ruby-minimap2.
-8. Release. For now, I include the shared library for Ubuntu in the gem.
+8. Release. 
+    - Do **not** include the shared library in the gem.
+    - rake minimap2:cleanall
 9. Write a brief release note.
